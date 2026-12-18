@@ -1,0 +1,4 @@
+Following AGENTS.md, ensure src/hooks exists and create two hooks:
+1. src/hooks/useProducts.ts: loads categories once on mount and fetches products when selectedCategory changes (supporting 'all' vs. specific category), using AbortController cleanup to cancel stale requests and silently ignore AbortError. Expose products, categories, isLoading, error, and retry.
+2. src/hooks/useBreakpointColumns.ts: tracks active grid columns (1 on mobile, 2 at sm 640px, 4 at lg 1024px) using window.matchMedia. Initialize columns to a deterministic default (e.g., 4) on initial render to avoid SSR hydration mismatches, and sync inside useEffect.
+Run npx tsc --noEmit to verify.

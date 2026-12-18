@@ -1,0 +1,1 @@
+"Read AGENTS.md. Inspect the existing project files and next.config.ts. Propose our implementation plan first, then create src/types/product.ts (matching Fake Store API's /products and /products/categories payloads) and src/types/grid.ts (for our single rich component type 'promo-banner' and 1-based afterRow slot config). Also configure fakestoreapi.com in next.config.ts."

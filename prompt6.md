@@ -1,0 +1,4 @@
+Following AGENTS.md, wire up the complete Product Listing Page in src/app/page.tsx:
+- Include accessible category filter buttons (using aria-pressed), search input, sort selector, and all 4 UI states (loading skeleton, error with retry, empty state, and populated ProductGrid).
+- Sync category, search, and sort state with URL search params (useSearchParams / useRouter) per AGENTS.md, and wrap the client PLP component in a <Suspense fallback={<ProductGridSkeleton />}> boundary inside src/app/page.tsx so static builds succeed cleanly.
+- Run npx tsc --noEmit, npm run lint, and npm run build to verify there are zero TypeScript, lint, or production build errors.
